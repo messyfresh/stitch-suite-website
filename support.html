@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Stitch Suite support: where your designs are stored, how updates work, and how to contact NixCloud." />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAF9F5" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0D2620" />
+<link rel="icon" type="image/png" href="/assets/logo-ball.png" />
+<title>Stitch Suite Support · Stitch Suite by NixCloud</title>
+<style>
+:root{color-scheme:light dark;--bg:#FAF9F5;--ink:#21332B;--brand:#184C41;--line:#D9E2DB;--soft:#EAF1EC}
+@media(prefers-color-scheme:dark){:root{--bg:#0D2620;--ink:#F2EFE6;--brand:#8FC1B2;--line:#2C4A40;--soft:#143329}}
+*{box-sizing:border-box}
+body{max-width:1060px;margin:auto;padding:0 5%;background:var(--bg);color:var(--ink);font:1.12rem/1.65 system-ui,sans-serif}
+header,nav,footer,.logo{display:flex;gap:1.3rem;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1.35rem 0;border-bottom:1px solid var(--line)}
+footer{margin-top:4rem;border-top:1px solid var(--line);border-bottom:0;font-size:.96rem}
+.logo{font:bold 1.8rem Verdana,Geneva,sans-serif;letter-spacing:-.03em;gap:.45rem;text-decoration:none;color:var(--brand)}
+.logo img{border-radius:30%}
+a{color:var(--brand);text-underline-offset:.23em}
+nav{font-size:1rem;gap:1em;font-weight:600}
+nav a:not([aria-current]):not(:hover){text-decoration:none}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:2px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--soft);color:var(--ink);padding:.7rem 1.1rem;border-radius:0 0 12px 0;font-weight:600;z-index:2}
+.skip:focus{left:0}
+main{margin:3rem auto;max-width:700px}
+h1,h2{font-family:Verdana,Geneva,sans-serif;color:var(--brand);line-height:1.15;letter-spacing:-.02em}
+h1{font-size:clamp(2.2rem,5.5vw,3.4rem);margin:0 0 1.1rem}
+h2{font-size:1.6rem;margin:2.25rem 0 .65rem}
+p{margin:.7rem 0 1.15rem}
+li{margin:.55rem 0}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--soft);padding:.1em .35em;border-radius:6px}
+@media(max-width:600px){header{gap:.6rem}nav{font-size:.9rem;gap:.85rem}body{font-size:1.04rem}main{margin-top:2rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a href="/" class="logo"><img src="/assets/logo-ball.png" width="43" height="43" alt="" />Stitch Suite</a>
+<nav aria-label="Main"><a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/support.html" aria-current="page">Support</a></nav></header>
+<main id="main">
+<h1>Stitch Suite support</h1>
+<h2>Ask NixCloud for help</h2>
+<p>Email <a href="mailto:support@nixcloud.org">support@nixcloud.org</a> with the Stitch Suite version (shown in the app's Settings), your Windows version, and what happened — including the steps that led to the problem.</p>
+<p>You never need to send a pattern file to get help: your designs are yours. If a screenshot helps, crop it to the relevant area first.</p>
+<h2>Where are my designs stored?</h2>
+<p>Your patterns are <code>.knitproj</code> files, saved wherever you put them on your PC. The app's own data — settings, recently opened patterns, your color library, and Knit Along progress — lives in <code>%LocalAppData%\KnittingApp</code>. Everything is stored locally on your computer; Stitch Suite has no account system and uploads nothing, so there is no cloud copy of your work.</p>
+<h2>Do I need an account or an internet connection?</h2>
+<p>No. Stitch Suite works fully offline and never asks you to sign in or create an account.</p>
+<h2>Is it really free?</h2>
+<p>Yes. Stitch Suite is completely free: no ads, no subscriptions, and no in-app purchases. Every feature is included.</p>
+<h2>How do updates work?</h2>
+<p>Updates come through the Microsoft Store and normally install automatically. To check manually, open the Microsoft Store app, go to <strong>Library</strong>, and choose <strong>Get updates</strong>.</p>
+<h2>The app closed unexpectedly. Did I lose my place?</h2>
+<p>Almost certainly not. Stitch Suite keeps a recovery copy of your chart and your Knit Along position as you work, and offers to restore them the next time it opens. If something still looks wrong, email us with what happened.</p>
+<h2>Moving to a new computer?</h2>
+<p>Copy your <code>.knitproj</code> files to the new PC — they open as-is. To bring along your recent patterns list and Knit Along progress too, also copy the <code>KnittingApp</code> folder from <code>%LocalAppData%</code> on the old PC to the same place on the new one.</p>
+</main>
+<footer><span>Stitch Suite by NixCloud</span><a href="mailto:support@nixcloud.org">support@nixcloud.org</a></footer>
+</body>
+</html>

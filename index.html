@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Stitch Suite is a free knitting chart designer for Windows. Fully offline, and everything stays on your PC." />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAF9F5" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0D2620" />
+<link rel="icon" type="image/png" href="/assets/logo-ball.png" />
+<title>Stitch Suite · Knitting chart designer by NixCloud</title>
+<style>
+:root{color-scheme:light dark;--bg:#FAF9F5;--ink:#21332B;--brand:#184C41;--line:#D9E2DB;--soft:#EAF1EC}
+@media(prefers-color-scheme:dark){:root{--bg:#0D2620;--ink:#F2EFE6;--brand:#8FC1B2;--line:#2C4A40;--soft:#143329}}
+*{box-sizing:border-box}
+body{max-width:1060px;margin:auto;padding:0 5%;background:var(--bg);color:var(--ink);font:1.12rem/1.65 system-ui,sans-serif}
+header,nav,footer,.logo{display:flex;gap:1.3rem;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1.35rem 0;border-bottom:1px solid var(--line)}
+footer{margin-top:4rem;border-top:1px solid var(--line);border-bottom:0;font-size:.96rem}
+.logo{font:bold 1.8rem Verdana,Geneva,sans-serif;letter-spacing:-.03em;gap:.45rem;text-decoration:none;color:var(--brand)}
+.logo img{border-radius:30%}
+a{color:var(--brand);text-underline-offset:.23em}
+nav{font-size:1rem;gap:1em;font-weight:600}
+nav a:not([aria-current]):not(:hover){text-decoration:none}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:2px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--soft);color:var(--ink);padding:.7rem 1.1rem;border-radius:0 0 12px 0;font-weight:600;z-index:2}
+.skip:focus{left:0}
+main{margin:3rem auto;max-width:700px}
+main.home{max-width:none;margin-top:1.5rem}
+h1,h2{font-family:Verdana,Geneva,sans-serif;color:var(--brand);line-height:1.15;letter-spacing:-.02em}
+h1{font-size:clamp(2.2rem,5.5vw,3.4rem);margin:0 0 1.1rem}
+h2{font-size:1.6rem;margin:2.25rem 0 .65rem}
+p{margin:.7rem 0 1.15rem}
+li{margin:.55rem 0}
+.hero{text-align:center;padding:2rem 0 .5rem}
+.hero img{width:132px;height:132px}
+.hero h1{margin-top:1rem}
+.tagline{font-size:1.3rem;max-width:640px;margin:0 auto}
+.claims{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:1rem;margin:2.2rem 0}
+.claims div{background:var(--soft);padding:1.3rem 1.4rem;border-radius:16px}
+.claims strong{display:block;font:bold 1.25rem Verdana,Geneva,sans-serif;color:var(--brand);margin-bottom:.4rem}
+.soon{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:1.4rem;text-align:center;font-size:1.2rem;margin:2.2rem 0}
+.directory{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:1rem}
+.directory a{background:var(--soft);padding:1.4rem;border-radius:16px;text-decoration:none}
+.directory a:hover strong{text-decoration:underline}
+.directory strong{font:bold 1.5rem Verdana,Geneva,sans-serif}
+.directory span{display:block;color:var(--ink);margin-top:.5rem;font-size:1rem}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--soft);padding:.1em .35em;border-radius:6px}
+@media(max-width:600px){header{gap:.6rem}nav{font-size:.9rem;gap:.85rem}body{font-size:1.04rem}main{margin-top:2rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a href="/" class="logo"><img src="/assets/logo-ball.png" width="43" height="43" alt="" />Stitch Suite</a>
+<nav aria-label="Main"><a href="/" aria-current="page">Home</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></nav></header>
+<main id="main" class="home">
+<div class="hero">
+<img src="/assets/logo-ball.png" alt="Stitch Suite logo: a ball of yarn" />
+<h1>Stitch Suite</h1>
+<p class="tagline">A knitting chart designer for Windows. Design your chart cell by cell, then knit from it row by row.</p>
+</div>
+<div class="claims">
+<div><strong>Completely free</strong>No ads, no subscriptions, no in-app purchases. Every feature is included for everyone.</div>
+<div><strong>Works fully offline</strong>No account, no sign-in, no internet connection needed. Stitch Suite just works, wherever you knit.</div>
+<div><strong>Everything stays on your PC</strong>Your designs, palettes and progress live in files on your own computer. Nothing is collected, and nothing is sent anywhere.</div>
+</div>
+<h2>What it does</h2>
+<ul>
+<li><strong>Chart editor</strong> — paint, fill, line, select and edge tools, with symmetry and knitting-mirror modes.</li>
+<li><strong>21 stitch symbols</strong> — a searchable picker, each symbol with right-side and wrong-side instructions.</li>
+<li><strong>Colorways</strong> — preview the same chart in different yarn colors without redrawing it.</li>
+<li><strong>Layers</strong> — stack stitch layers, trace over a reference photo, and reorder or fade each layer.</li>
+<li><strong>Motifs, repeats and find &amp; replace</strong> — plus multiple charts per pattern and held-stitch edge marks.</li>
+<li><strong>Exports that respect the knitter</strong> — PDF, PNG and JPEG with row and column numbers, legend and glossary pages, tiled printing for large charts, and a finished pattern book PDF.</li>
+<li><strong>Knit Along</strong> — a row-by-row companion that highlights your current row and stitch, tracks repeats and reminders, and keeps your place even if the app or PC stops unexpectedly.</li>
+<li><strong>Accessibility views</strong> — grayscale and color-vision simulations plus a high-contrast view, so colorwork reads clearly for every knitter.</li>
+</ul>
+<div class="soon"><strong>Coming soon to the Microsoft Store</strong> — free for everyone.</div>
+<div class="directory">
+<a href="/privacy.html"><strong>Privacy →</strong><span>Short version: Stitch Suite collects nothing. Read the full policy.</span></a>
+<a href="/support.html"><strong>Support →</strong><span>Where your designs live, how updates work, and how to reach NixCloud.</span></a>
+</div>
+</main>
+<footer><span>Stitch Suite by NixCloud</span><a href="mailto:support@nixcloud.org">support@nixcloud.org</a></footer>
+</body>
+</html>
